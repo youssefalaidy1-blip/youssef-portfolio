@@ -1,0 +1,20 @@
+/* contact only */
+.page{padding-top:70px}
+h1{font-size:clamp(2.4rem,7vw,4.6rem);font-weight:900;line-height:1.15}
+h1 .red{color:var(--red)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:52px;margin-top:46px;align-items:start}
+.way{display:flex;justify-content:space-between;align-items:center;gap:16px;border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin-bottom:14px;background:var(--bg2);transition:.18s}
+a.way:hover{border-color:var(--red);transform:translateY(-2px)}
+.way h2{font-size:1.15rem}
+.way p{color:var(--muted);font-size:.93rem}
+.way .go{font-size:1.4rem;color:var(--muted)}
+form{border:1px solid var(--line);border-radius:18px;padding:28px;background:var(--bg2)}
+form h2{font-size:1.3rem;margin-bottom:6px}
+form .hint{color:var(--muted);font-size:.93rem;margin-bottom:20px}
+label{display:block;font-size:.93rem;font-weight:700;margin:16px 0 7px}
+input,select,textarea{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:11px;color:var(--ink);padding:12px 15px;font:inherit}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--red)}
+textarea{min-height:120px;resize:vertical}
+form .btn{margin-top:22px;width:100%;justify-content:center;cursor:pointer;font:inherit}
+#done{display:none;margin-top:16px;color:#3ecf6e;font-size:.95rem}
+@media(max-width:860px){.cols{grid-template-columns:1fr}}
