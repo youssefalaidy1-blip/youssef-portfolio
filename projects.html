@@ -1,107 +1,20 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>الشغل — يوسف عمر العايدي</title>
-<meta name="description" content="مشاريع يوسف العايدي: مواقع تعليمية تفاعلية، ألعاب برمجة، وصفحات هبوط للأنشطة الصغيرة.">
-<link rel="icon" href="assets/ya-logo.jpg">
+<title>Projects — Youssef Alaidy</title>
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/projects.css">
 </head>
 <body>
-
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="index.html">
-      <img src="assets/ya-logo.jpg" alt="YA">
-      <span>Youssef Alaidy<small>يوسف عمر العايدي</small></span>
-    </a>
-    <button class="burger" id="burger" aria-expanded="false" aria-label="القائمة">☰</button>
-    <nav class="links" id="links">
-      <a href="index.html">الرئيسية</a>
-      <a href="about.html">عنّي</a>
-      <a href="projects.html">الشغل</a>
-      <a class="cta" href="contact.html">كلّمني</a>
-    </nav>
-  </div>
-</header>
-
-<main class="wrap page">
-  <p class="mono"><b>02</b> — الشغل</p>
-  <h1>حاجات بنيتها<span class="red">،</span><br>وشغّالة دلوقتي</h1>
-  <p class="intro">كل مشروع تحت تقدر تفتحه وتجرّبه بنفسك. دي مش صور من تصميم — دي مواقع حقيقية الناس بتستخدمها.</p>
-
-  <div class="filters" role="group" aria-label="فلترة المشاريع">
-    <button class="on" data-filter="all">الكل</button>
-    <button data-filter="edu">تعليمي</button>
-    <button data-filter="game">ألعاب</button>
-    <button data-filter="site">مواقع وصفحات</button>
-  </div>
-
-  <div class="grid">
-    <article class="proj rv" data-type="edu">
-      <div class="meta"><span class="mono">موقع تعليمي</span><span class="mono">2026</span></div>
-      <h2>YA ثانوية عامة</h2>
-      <p>مذاكرة تالتة ثانوي على شكل لعبة: 13 مادة، 273 سؤال، مراجعة لكل فصل، مستويات صعوبة، نقط ولوحة شرف، ومعمل كيمياء تفاعلي تجرّب فيه المعادلة بنفسك.</p>
-      <div class="tags"><i>13 مادة</i><i>273 سؤال</i><i>لوحة شرف</i><i>PWA</i></div>
-      <a class="open" href="https://youssefalaidy1-blip.github.io/ya-thanaweya/" target="_blank" rel="noopener">افتح الموقع ←</a>
-    </article>
-
-    <article class="proj rv" data-type="edu">
-      <div class="meta"><span class="mono">تعليم برمجة</span><span class="mono">2026</span></div>
-      <h2>YA C++</h2>
-      <p>C++ من الصفر بالعربي البسيط: شرح كل درس فوق والأسئلة تحته، مراجعة كل 3 دروس، وأسئلة كتابة كود. 18 مستوى و144 سؤال.</p>
-      <div class="tags"><i>18 مستوى</i><i>144 سؤال</i><i>كتابة كود</i><i>PWA</i></div>
-      <a class="open" href="https://youssefalaidy1-blip.github.io/ya-loops-game/" target="_blank" rel="noopener">افتح الموقع ←</a>
-    </article>
-
-    <article class="proj rv" data-type="game">
-      <div class="meta"><span class="mono">لعبة</span><span class="mono">2026</span></div>
-      <h2>YA Code — خمّن الناتج</h2>
-      <p>شوف الكود وخمّن هيطبع إيه: أسئلة فخ من Python وJavaScript وC++، بنقط وسلسلة إجابات صح و3 قلوب.</p>
-      <div class="tags"><i>18 سؤال</i><i>3 مستويات</i><i>مؤقّت</i></div>
-      <a class="open" href="https://youssefalaidy1-blip.github.io/ya-code-game/" target="_blank" rel="noopener">العب ←</a>
-    </article>
-
-    <article class="proj rv" data-type="site">
-      <div class="meta"><span class="mono">موقع شخصي</span><span class="mono">2026</span></div>
-      <h2>موقعي الشخصي</h2>
-      <p>صفحة تعريفية بخدماتي وأسعاري ونماذج صفحات هبوط لكافيه وعيادة ومتجر وجيم، بمعرض صور وطريقة تواصل مباشرة.</p>
-      <div class="tags"><i>نماذج صفحات هبوط</i><i>أسعار واضحة</i></div>
-      <a class="open" href="https://youssefalaidy1-blip.github.io/" target="_blank" rel="noopener">افتح الموقع ←</a>
-    </article>
-
-    <article class="proj rv" data-type="site">
-      <div class="meta"><span class="mono">نظام ويب</span><span class="mono">2026</span></div>
-      <h2>حضوري — نظام حضور</h2>
-      <p>نظام تسجيل حضور بالباركود والموقع: حساب لكل مستخدم حسب دوره، جلسات محاضرات بكود بيتغيّر، واستيراد أسماء من PDF وإكسل. مصمم يتحمّل آلاف المستخدمين.</p>
-      <div class="tags"><i>Supabase</i><i>باركود + GPS</i><i>صلاحيات</i></div>
-      <p class="private">مشروع خاص — مش متاح للعامة.</p>
-    </article>
-
-    <article class="proj rv" data-type="site">
-      <div class="meta"><span class="mono">محتوى</span><span class="mono">يوميًا</span></div>
-      <h2>YA Code على تيك توك</h2>
-      <p>3 فيديوهات برمجة خفيفة كل يوم: فكرة مهمة في ثواني، خمّن الناتج، طلّع الغلطة، وأدوات توفّر وقتك.</p>
-      <div class="tags"><i>برمجة خفيفة</i><i>3 فيديوهات يوميًا</i></div>
-      <a class="open" href="https://www.tiktok.com/@youssef.alaidy" target="_blank" rel="noopener">شوف القناة ←</a>
-    </article>
-  </div>
-</main>
-
-<footer>
-  <div class="wrap foot">
-    <p>© <span id="year"></span> يوسف عمر العايدي — YA</p>
-    <nav class="socials">
-      <a href="https://t.me/youssef_alaidy" target="_blank" rel="noopener">تيليجرام</a>
-      <a href="https://www.tiktok.com/@youssef.alaidy" target="_blank" rel="noopener">تيك توك</a>
-      <a href="about.html">عنّي</a>
-      <a href="contact.html">تواصل</a>
-    </nav>
-  </div>
-</footer>
-
+<header><a class="logo" href="index.html">Youssef<span>.</span></a><button class="menu-btn" id="menuBtn" aria-expanded="false">Menu <i></i></button></header>
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-hidden="true"><button class="close" id="closeBtn" aria-label="Close">×</button><p class="drawer-title">Where to?</p><nav>
+<a href="index.html"><small>01</small>Home</a><a href="about.html"><small>02</small>About</a><a href="projects.html"><small>03</small>Projects</a><a href="contact.html"><small>04</small>Contact</a></nav>
+<div class="drawer-links"><a href="#">GitHub</a><a href="#">Instagram</a><a href="#">Email</a></div></aside>
+<main><section class="page"><p class="eyebrow">PROJECTS</p><h1>SELECTED<br><span>WORK</span></h1><div class="list"><a class="row" href="#" data-preview="PROJECT 01"><span class="num">01</span><span class="row-main"><strong>Project Title</strong><small>Write a short project description here.</small><em><b>Technology</b><b>Technology</b><b>Technology</b></em></span><span class="year">20XX</span><span class="arrow">↗</span></a><a class="row" href="#" data-preview="PROJECT 02"><span class="num">02</span><span class="row-main"><strong>Project Title</strong><small>Write a short project description here.</small><em><b>Technology</b><b>Technology</b><b>Technology</b></em></span><span class="year">20XX</span><span class="arrow">↗</span></a><a class="row" href="#" data-preview="PROJECT 03"><span class="num">03</span><span class="row-main"><strong>Project Title</strong><small>Write a short project description here.</small><em><b>Technology</b><b>Technology</b><b>Technology</b></em></span><span class="year">20XX</span><span class="arrow">↗</span></a><a class="row" href="#" data-preview="PROJECT 04"><span class="num">04</span><span class="row-main"><strong>Project Title</strong><small>Write a short project description here.</small><em><b>Technology</b><b>Technology</b><b>Technology</b></em></span><span class="year">20XX</span><span class="arrow">↗</span></a></div><div class="preview" id="preview">PROJECT 01</div></section></main>
+<footer><div class="foot-top"><h2>LET'S BUILD<br>SOMETHING<span>.</span></h2><div class="foot-cols"><div><p>EXPLORE</p><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></div><div><p>ELSEWHERE</p><a href="#">GitHub</a><a href="#">Vercel</a><a href="#">Email</a><a href="#">Instagram</a><a href="#">WhatsApp</a></div></div></div><div class="copyright">© <span id="year"></span> Youssef Alaidy</div><div class="giant">GET IN TOUCH</div></footer>
 <script src="js/main.js"></script>
 <script src="js/projects.js"></script>
 </body>

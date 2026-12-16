@@ -1,98 +1,20 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>تواصل — يوسف عمر العايدي</title>
-<meta name="description" content="كلّم يوسف العايدي على تيليجرام لطلب صفحة هبوط أو موقع لنشاطك.">
-<link rel="icon" href="assets/ya-logo.jpg">
+<title>Contact — Youssef Alaidy</title>
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/contact.css">
 </head>
 <body>
-
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="index.html">
-      <img src="assets/ya-logo.jpg" alt="YA">
-      <span>Youssef Alaidy<small>يوسف عمر العايدي</small></span>
-    </a>
-    <button class="burger" id="burger" aria-expanded="false" aria-label="القائمة">☰</button>
-    <nav class="links" id="links">
-      <a href="index.html">الرئيسية</a>
-      <a href="about.html">عنّي</a>
-      <a href="projects.html">الشغل</a>
-      <a class="cta" href="contact.html">كلّمني</a>
-    </nav>
-  </div>
-</header>
-
-<main class="wrap page">
-  <p class="mono"><b>03</b> — تواصل</p>
-  <h1>يلا نشتغل<span class="red">؟</span></h1>
-
-  <div class="cols">
-    <div class="rv">
-      <a class="way" href="https://t.me/youssef_alaidy" target="_blank" rel="noopener">
-        <span><h2>تيليجرام</h2><p>@youssef_alaidy — أسرع طريقة توصلّي</p></span>
-        <span class="go">↖</span>
-      </a>
-      <a class="way" href="https://www.tiktok.com/@youssef.alaidy" target="_blank" rel="noopener">
-        <span><h2>تيك توك</h2><p>@youssef.alaidy — YA Code</p></span>
-        <span class="go">↖</span>
-      </a>
-      <div class="way">
-        <span><h2>الدفع</h2><p>للعملاء في مصر: فودافون كاش. وبرّه مصر نتفق على الطريقة قبل الشغل.</p></span>
-      </div>
-      <div class="way">
-        <span><h2>الرد</h2><p>عادةً برد في نفس اليوم. لو اتأخرت عليك، ابعت تاني — الرسالة ممكن تكون ضاعت وسط الزحمة.</p></span>
-      </div>
-    </div>
-
-    <form id="brief" class="rv">
-      <h2>قولّي محتاج إيه</h2>
-      <p class="hint">املأ دي وهدوس الزر، الرسالة هتتنسخ وتفتحلك تيليجرام تلزقها وتبعت. الميزانية دي تقريبية بس، والسعر النهائي بأكده بنفسي قبل أي دفع.</p>
-
-      <label for="name">اسمك</label>
-      <input id="name" type="text" placeholder="مثال: أحمد — كافيه النيل" autocomplete="name">
-
-      <label for="kind">محتاج إيه؟</label>
-      <select id="kind">
-        <option>صفحة هبوط لنشاطي</option>
-        <option>موقع صغير (كام صفحة)</option>
-        <option>محتوى سوشيال ميديا</option>
-        <option>حاجة تانية — هشرحها</option>
-      </select>
-
-      <label for="budget">الميزانية التقريبية</label>
-      <select id="budget">
-        <option>لسه مش عارف — قولّي الأسعار</option>
-        <option>حوالي $25</option>
-        <option>حوالي $50</option>
-        <option>حوالي $90 أو أكتر</option>
-      </select>
-
-      <label for="msg">تفاصيل سريعة</label>
-      <textarea id="msg" placeholder="نشاطك إيه؟ وعايز العميل يعمل إيه لما يدخل الصفحة؟ يحجز؟ يكلّمك واتساب؟"></textarea>
-
-      <button class="btn red" type="submit">انسخ الرسالة وافتح تيليجرام</button>
-      <p id="done">تمام، الرسالة اتنسخت. الصقها في تيليجرام وابعتها.</p>
-    </form>
-  </div>
-</main>
-
-<footer>
-  <div class="wrap foot">
-    <p>© <span id="year"></span> يوسف عمر العايدي — YA</p>
-    <nav class="socials">
-      <a href="https://t.me/youssef_alaidy" target="_blank" rel="noopener">تيليجرام</a>
-      <a href="https://www.tiktok.com/@youssef.alaidy" target="_blank" rel="noopener">تيك توك</a>
-      <a href="about.html">عنّي</a>
-      <a href="projects.html">الشغل</a>
-    </nav>
-  </div>
-</footer>
-
+<header><a class="logo" href="index.html">Youssef<span>.</span></a><button class="menu-btn" id="menuBtn" aria-expanded="false">Menu <i></i></button></header>
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-hidden="true"><button class="close" id="closeBtn" aria-label="Close">×</button><p class="drawer-title">Where to?</p><nav>
+<a href="index.html"><small>01</small>Home</a><a href="about.html"><small>02</small>About</a><a href="projects.html"><small>03</small>Projects</a><a href="contact.html"><small>04</small>Contact</a></nav>
+<div class="drawer-links"><a href="#">GitHub</a><a href="#">Instagram</a><a href="#">Email</a></div></aside>
+<main><section class="page"><p class="eyebrow">CONTACT</p><h1>LET'S<br><span>TALK</span></h1><div class="contact-grid"><form id="contactForm"><label>Your Name<input type="text" placeholder="Your name"></label><label>Your Email<input type="email" placeholder="your@email.com"></label><label>Your Message<textarea placeholder="Write your message here..."></textarea></label><button class="btn dark" type="submit">SEND MESSAGE</button><p id="formNote"></p></form><aside><p class="label">EMAIL</p><a href="#">your@email.com</a><p class="label">SOCIALS</p><a href="#">GitHub</a><a href="#">Instagram</a><a href="#">WhatsApp</a></aside></div></section></main>
+<footer><div class="foot-top"><h2>LET'S BUILD<br>SOMETHING<span>.</span></h2><div class="foot-cols"><div><p>EXPLORE</p><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></div><div><p>ELSEWHERE</p><a href="#">GitHub</a><a href="#">Vercel</a><a href="#">Email</a><a href="#">Instagram</a><a href="#">WhatsApp</a></div></div></div><div class="copyright">© <span id="year"></span> Youssef Alaidy</div><div class="giant">GET IN TOUCH</div></footer>
 <script src="js/main.js"></script>
 <script src="js/contact.js"></script>
 </body>
